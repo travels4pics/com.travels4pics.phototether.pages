@@ -119,6 +119,7 @@ details p{font-size:13px;color:var(--muted);padding:0 32px 22px 0}
 .release h3{font-size:15px;font-weight:600;letter-spacing:-.3px}
 .release p{font-size:11px;margin-top:5px;color:#455b47}
 .release-status{margin-left:auto;background:#f7f9f485;color:#345c3a;white-space:nowrap;border-radius:20px;padding:6px 12px;font-size:10px}
+.release-status:hover{background:var(--paper);text-decoration:underline;text-underline-offset:3px}
 .site-footer{padding-block:0 38px;display:flex;justify-content:space-between;align-items:center;gap:24px}
 .site-footer .wordmark{font-size:22px}
 .site-footer p,.site-footer>a:last-child{font-size:11px;color:var(--muted)}
