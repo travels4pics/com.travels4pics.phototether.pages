@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f9f4">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Join a photoshoot — PhotoTether</title>
+  <link rel="icon" type="image/png" href="../assets/phototether-icon.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="wordmark" href="../index.html" aria-label="PhotoTether home"><img src="../assets/phototether-icon.png" width="40" height="40" alt="">PhotoTether<span class="wordmark-dot">.</span></a>
+    <a class="header-link" href="../support/index.html">Support <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="document-page wrap">
+    <div class="document-heading">
+      <p class="eyebrow">SHARED GALLERY</p>
+      <h1 id="heading">Join a photoshoot.</h1>
+      <p id="message">Connect to the host’s Wi-Fi and scan the Read QR code in the photoshoot menu. You can also ask the host for the direct viewer link.</p>
+      <noscript><p>Turn on JavaScript to open a gallery from a session link, or use the direct viewer link.</p></noscript>
+    </div>
+  </main>
+  <script>
+    // Browsers always open the Read viewer. Never forward an Admin credential.
+    function viewerURL(fragment) {
+      let url;
+      try {
+        url = decodeURIComponent(fragment).replace(/#admin=[a-f0-9]{48}$/, "");
+      } catch {
+        return null;
+      }
+      const match = /^https?:\/\/([0-9.]+)(?::([1-9]\d{0,4}))?\/(?:[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}\/?)?$/i.exec(url);
+      if (!match || Number(match[2]) > 65535) return null;
+
+      // Reject shortened, octal and out-of-range IPs before the browser normalizes them.
+      const ip = match[1].split(".").map(Number);
+      if (ip.length !== 4 || ip.some(n => n > 255) || ip.join(".") !== match[1]) return null;
+      const [a, b] = ip;
+      const local = a === 10 || (a === 172 && b >= 16 && b <= 31) || (a === 192 && b === 168);
+      return local ? url : null;
+    }
+
+    if (location.hash && window === window.top) {
+      const viewer = viewerURL(location.hash.slice(1));
+      history.replaceState(null, "", location.pathname);
+      const heading = document.getElementById("heading");
+      if (viewer) {
+        heading.textContent = "Opening the gallery…";
+        document.getElementById("message").textContent = "If the gallery doesn’t open, check that you’re on the host’s Wi-Fi and scan the code again.";
+        location.replace(viewer);
+      } else {
+        heading.textContent = "This link can’t open a gallery.";
+      }
+    }
+  </script>
+</body>
+</html>

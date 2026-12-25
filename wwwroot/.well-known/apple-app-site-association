@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "K9K4469W8X.com.travels4pics.phototether.lite.ios",
+          "K9K4469W8X.com.travels4pics.phototether.mirror"
+        ],
+        "components": [
+          { "/": "/session/" }
+        ]
+      }
+    ]
+  }
+}
