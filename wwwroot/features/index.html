@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f9f4">
-  <meta name="description" content="Plan a shoot on iPad, manage multiple cameras, recover missed photos, join a PhotoTether gallery, calibrate JPEGs with ColorChecker and set up Kiosk Mode.">
+  <meta name="description" content="Set up PhotoTether Lite and Mirror, share Read or Admin access, pair an Apple Watch, use Canon Fast Transfers, review bursts and edit Shot Plan on iPad.">
   <title>Feature guide — PhotoTether Lite and Mirror</title>
   <link rel="icon" type="image/png" href="../assets/phototether-icon.png">
   <link rel="stylesheet" href="../styles.css">
@@ -26,7 +26,7 @@
     <header class="document-heading">
       <p class="eyebrow">PHOTOTETHER LITE &amp; MIRROR</p>
       <h1>Feature guide</h1>
-      <p>Start a shoot, join one from a second screen or pick up where a transfer stopped. Choose a task for steps and device requirements.</p>
+      <p>Connect your cameras, invite the crew and review each shot as it arrives. Choose a task for setup steps and device requirements.</p>
     </header>
     <div class="guide-layout">
       <nav class="guide-nav" id="topics" aria-label="Guide topics">
@@ -36,11 +36,12 @@
           <li><a href="#connect">Connect &amp; import</a></li>
           <li><a href="#manage">Manage cameras</a></li>
           <li><a href="#recovery">Recover photos</a></li>
-          <li><a href="#sharing">Share the gallery</a></li>
+          <li><a href="#sharing">Read &amp; Admin access</a></li>
+          <li><a href="#apple-watch">Apple Watch remote</a></li>
           <li><a href="#kiosk">Kiosk Mode</a></li>
           <li><a href="#capture">Camera &amp; lighting</a></li>
           <li><a href="#organize">QR groups</a></li>
-          <li><a href="#review">Focus &amp; exposure</a></li>
+          <li><a href="#review">Review photos &amp; bursts</a></li>
           <li><a href="#select">Color, ratings &amp; export</a></li>
           <li><a href="#present">Present &amp; cast</a></li>
         </ol>
@@ -48,42 +49,57 @@
       <div class="guide-body">
         <aside class="guide-note">
           <strong>Which app do I need?</strong>
-          <p>Use PhotoTether Lite to host or join a shoot on a <a href="#join-desktop">computer</a>, <a href="#other-viewers">iPhone or iPad</a>. Mirror and web browsers join as viewers. This guide covers development builds. Check the <a href="../index.html#availability">App Store listings</a> for released apps. Windows is coming soon. Android Mirror is in development.</p>
+          <p>PhotoTether Lite can host or join a shoot on a <a href="#join-desktop">computer</a>, <a href="#other-viewers">iPhone or iPad</a>. Mirror joins a running host. For remote controls, use an <a href="#admin">Admin invitation</a> in an updated app or pair an <a href="#apple-watch">Apple Watch</a>. Browsers have Read access.</p>
+          <p>This guide covers development builds. Features in the <a href="../index.html#availability">released apps</a> may differ. Windows is coming soon. Android Mirror is in development.</p>
         </aside>
 
         <section id="plan" aria-labelledby="plan-title">
           <h2 id="plan-title">Plan the shoot</h2>
-          <p>Choose an empty work folder or reopen a PhotoTether folder. Start with camera connections and HTTP off to prepare privately. Use the menu at the top left on desktop or the QR button on an iPhone or iPad host.</p>
+          <p>Choose an empty work folder or reopen a PhotoTether folder. Start with camera connections and HTTP off to prepare privately. On a desktop or iPad host, choose <strong>☰</strong> for Session Tools. On an iPhone host, use <strong>Open</strong> for planning tools and the QR button for the photoshoot menu.</p>
           <h3 id="checklist">Keep a Shoot Checklist</h3>
-          <p>On the host, open <strong>Shoot Checklist</strong>. Add props and quantities to <strong>Purchase</strong>. They appear in <strong>Pack</strong> too. Mark each purchase complete to unlock its packing checkbox. Add gear you already own directly to Pack. Reopening the shoot restores both lists.</p>
+          <p>Open <strong>Shoot Checklist</strong> on the host or choose <strong>Open → Shoot Checklist</strong> after joining as an <a href="#admin">Admin</a> in Lite on iPhone or iPad. Both devices work on the same lists. Pull down on the mobile list to see the latest changes.</p>
+          <p>Add props and quantities to <strong>Purchase</strong>. They appear in <strong>Pack</strong> too. Mark each purchase complete to unlock its packing checkbox. Add gear you already own directly to Pack. Reopening the shoot restores both lists.</p>
           <p>To bring in an existing list, paste it into <strong>Item name</strong> and choose <strong>Add All Records</strong>. Each nonempty line becomes an unchecked item with a quantity of one. Adjust quantities before checking items off.</p>
-          <figure>
-            <a href="../assets/shoot-checklist.png"><img src="../assets/shoot-checklist.png" width="960" height="612" alt="Shoot Checklist showing quantity controls and orange Quantity Changed warnings for six white peonies in Purchase and Pack."></a>
-            <figcaption>Choose a quantity from 1 to 10 or use − and + on any row. If the quantity changes after you check an item, tap each orange triangle to confirm the new count.</figcaption>
+          <figure class="desktop-shot">
+            <a href="../assets/shoot-checklist.png"><img src="../assets/shoot-checklist.png" width="2880" height="1800" alt="Shoot Checklist with four of six purchases complete and four of eight items packed. The 85 mm lens appears only in Pack." loading="lazy"></a>
+            <figcaption>The extra batteries are purchased and ready to pack. The foam board still needs to be purchased.</figcaption>
           </figure>
+          <p>Choose a quantity from 1 to 10 or use − and + on any row. If the quantity changes after you check an item, tap each orange triangle to confirm the new count.</p>
           <h3 id="shot-plan">Sketch setups and poses on desktop, iPad or iPhone</h3>
-          <p>Select a folder and choose <strong>Open Shot Plan</strong> before starting. During a desktop shoot, use <strong>Session Tools → Shot Plan</strong>. Use <strong>Master</strong> for the overall concept, <strong>+ Setup</strong> for each scene and <strong>+ Pose</strong> for variations. Moving a setup moves its poses with it. Check off finished pages as you shoot.</p>
+          <p>On desktop, start the shoot and choose <strong>Session Tools → Shot Plan → Edit</strong>. After starting a shoot on iPad or iPhone, choose <strong>☰ → Shot Plan</strong> on iPad or <strong>Open → Shot Plan</strong> on iPhone.</p>
+          <p>Use <strong>Master</strong> for the overall concept, <strong>+ Setup</strong> for each scene and <strong>+ Pose</strong> for variations. Moving a setup moves its poses with it. Check off finished pages as you shoot.</p>
           <p>Choose <strong>Draw</strong> to see six pens. Tap a pen to select it, then tap it again to adjust its color and thickness. Turn off <strong>Pen Pressure</strong> below the slider for fixed-width strokes. Each pen remembers its own setting. Existing strokes stay the same.</p>
           <p>In <strong>Erase</strong>, choose <strong>Line Segment</strong> to remove a stroke or <strong>Pixel</strong> to erase part of it. Use the slider beside <strong>Pixel</strong> to set thickness from 1 to 10.</p>
           <p>Circle ink with <strong>Lasso</strong> and right-click or hold the selection to copy, recolor or flip it. <strong>Flip Vertical |</strong> swaps left and right. <strong>Flip Horizontal —</strong> swaps top and bottom. Right-click or hold the canvas to <strong>Insert Image</strong> or <strong>Paste Image</strong>. Use <strong>Photos</strong> to arrange references.</p>
+          <figure class="desktop-shot">
+            <a href="../assets/shot-plan.png">
+              <picture>
+                <source type="image/webp" srcset="../assets/shot-plan.webp">
+                <img src="../assets/shot-plan.png" width="2880" height="1800" alt="Shot Plan in Draw mode with a diagram of the camera, key light, rim light and black flag beside three portraits of Elena Cruz." loading="lazy">
+              </picture>
+            </a>
+            <figcaption>Sketch where the lights go and keep reference photos for each pose on the same page.</figcaption>
+          </figure>
           <p>Use the mouse wheel or pinch to zoom. Swipe with two fingers to pan on a touchscreen or supported touchpad. If your device treats a swipe as a mouse wheel, choose <strong>Pan</strong> and drag instead. Choose <strong>Fit page</strong> to see the whole sketch.</p>
-          <p>Anyone with gallery access can see saved drawings and reference photos. Choose <strong>Open → Shot Plan</strong> in a browser, <strong>View → Shot Plan</strong> in Mirror or <strong>Shot Plan</strong> in the desktop viewer. Turn on <strong>Follow Host</strong> to follow the host’s page, zoom and position. Turn it off to browse independently. The checklist stays on the host.</p>
-          <h3 id="edit-on-ipad">Edit a desktop Shot Plan on iPad</h3>
-          <p>Use PhotoTether Lite on both devices. The desktop keeps hosting while one person edits on the iPad. Standalone Mirror stays read-only. The paired iPad downloads the whole plan, including original reference images. Use a trusted device and network, preferably with <a href="#encryption">HTTPS</a>.</p>
+          <p>Anyone with gallery access can see saved drawings and reference photos. In a browser or a joined copy of Lite on iPhone or iPad, choose <strong>Open → Shot Plan</strong>. Use <strong>View → Shot Plan</strong> in Mirror or <strong>Shot Plan</strong> in the desktop viewer. Turn on <strong>Follow Host</strong> to follow the host’s page, zoom and position. Turn it off to browse independently.</p>
+          <h3 id="onenote">Import a OneNote sketch on Windows or Mac</h3>
+          <p>Choose <strong>Shot Plan → Edit → Import from OneNote…</strong>. On Windows, unlock the section in desktop OneNote and select <strong>Browse open notebooks</strong>. On either platform, use <strong>Choose file…</strong> for an unencrypted <code>.one</code> or <code>.onepkg</code> file up to 512 MiB. On Mac, use OneNote’s <strong>Preferences → Backups</strong>, then <strong>File → Open Backups</strong> to find the section.</p>
+          <p>Search for a page, select <strong>Include embedded pictures</strong> if you want its supported reference images, then choose <strong>Import as setup</strong>. Use <strong>Lasso</strong> to move, resize or recolor ink. Typed notes, links and attachments stay in OneNote. The new setup is a one-time copy visible to everyone in the gallery.</p>
+          <h3 id="edit-on-ipad">Edit a shared Shot Plan on iPad</h3>
+          <p>Use updated versions of PhotoTether Lite on both devices. An <a href="#admin">Admin QR code</a> replaces the old editing code. Only one person can edit at a time. The iPad downloads the whole plan, including original reference images. Use a trusted device and network, preferably with <a href="#encryption">HTTPS</a>.</p>
           <ol>
-            <li>Start the desktop shoot with gallery sharing on. In PhotoTether Lite on iPad, choose <strong>Join a session</strong> and scan the viewer QR code.</li>
-            <li>On desktop, open <strong>Session Tools → Shot Plan → Edit on iPad…</strong>. Leave the window open. The eight-digit code works once and expires after two minutes.</li>
-            <li>On iPad, choose <strong>View → Shot Plan → Edit</strong>, enter the code and tap <strong>Start editing</strong>. After the download, sketch with Apple Pencil or add references. On desktop, use <strong>Follow iPad</strong> to watch saved changes.</li>
-            <li>Wait for <strong>All changes synced</strong> and tap the circular close button at the top right to return control. The host can also choose <strong>Take Back Control</strong>.</li>
+            <li>Start the shoot with gallery sharing on. If an iPhone or iPad hosts, close its Shot Plan editor. In the host’s photoshoot menu, switch <strong>Read</strong> to <strong>Admin</strong>.</li>
+            <li>On the editing iPad, choose <strong>Join a session</strong> and scan the Admin QR. Choose <strong>Open → Shot Plan → Edit → Start editing</strong>. Sketch with Apple Pencil or add references. A desktop host can choose <strong>Follow editor</strong> to watch.</li>
+            <li>Wait for <strong>All changes synced</strong> and tap the circular close button. To end remote editing from the host, use <strong>Take Back Control</strong> in the desktop planner or <strong>Take back Shot Plan control</strong> in the iPhone or iPad photoshoot menu.</li>
           </ol>
-          <p>If syncing stalls after a local save, choose <strong>Stop waiting → Keep draft and exit</strong>. Rejoin the same shoot with a fresh editing code and select <strong>Resume with code</strong>. If someone else has edited the plan, use <strong>Recover Shot Plan drafts…</strong> on the iPad’s opening screen to save a separate copy. Check the copy before deleting the draft.</p>
+          <p id="drafts"><strong>Sync interrupted?</strong> After a local save, choose <strong>Stop waiting → Keep draft and exit</strong>. Scan the current Admin QR, open <strong>Open → Shot Plan → Edit</strong> and tap <strong>Resume editing</strong>. If the plan changed, use <strong>Recover Shot Plan drafts…</strong> on the iPad’s opening screen to save a separate copy. If the local save itself fails, keep the editor open and choose <strong>Retry</strong> or <strong>Export copy…</strong>.</p>
           <h3 id="pen">Set up a pressure-sensitive pen</h3>
           <p>Using a Wacom tablet? With <strong>Pen Pressure</strong> on, press harder for thicker lines. On pens that report an eraser tip, flip the pen to erase a stroke. Select <strong>Ignore touch</strong> to rest your hand on the canvas while editing. On Windows, keep Windows Ink enabled in Wacom Center.</p>
           <p>When Shot Plan detects a Wacom tablet, choose <strong>Auto-configure…</strong> under the canvas. Press the two side buttons in order and select <strong>Use in Shot Plan</strong>. If the buttons don’t send separate clicks, assign the first to <strong>Right Click</strong> and the second to <strong>Middle Click</strong> in Wacom Center.</p>
           <p>Compatible Mac and Windows drivers also support automatic setup. On a Mac, choose <strong>Check Mac driver</strong> and allow Automation access if prompted. Verify the pen and confirm before selecting <strong>Configure Mac driver</strong>. Driver changes can affect other apps.</p>
           <p>Hold the first button and drag to pan. Hold the second and drag up or down to zoom around the pen tip. With one button, hold Shift while you right-drag to zoom. Draw near any edge to scroll into more space. Move inward or lift the pen to stop scrolling.</p>
           <h3 id="inspo">Share reference photos with an Inspo Album</h3>
-          <p>On desktop, choose <strong>Session Tools → Link Inspo Album</strong>. Pick a folder on Mac, Windows or Linux, or an Apple Photos album on Mac. On an iPhone or iPad host, choose <strong>Open → Inspo Album</strong> to link a Photos album or file folder. Grant access when prompted. To switch or stop sharing, tap <strong>Change link</strong> or <strong>Remove link</strong> above the photo grid.</p>
+          <p>On desktop, choose <strong>Session Tools → Link Inspo Album</strong>. Pick a folder on Mac, Windows or Linux, or an Apple Photos album on Mac. Choose <strong>☰ → Inspo Album</strong> on an iPad host or <strong>Open → Inspo Album</strong> on an iPhone host to link a Photos album or file folder. Grant access when prompted. To switch or stop sharing, tap <strong>Change link</strong> or <strong>Remove link</strong> above the photo grid.</p>
           <p>Choose <strong>Open → Inspo Album</strong> in a browser, <strong>Inspo Album</strong> in a joined desktop gallery or <strong>View Inspo Album</strong> in Apple Mirror. Choose a folder containing only references you want to share. The desktop folder option skips subfolders. The read-only view refreshes as images change. Only the host can change or remove the link. Removing it leaves the source photos in place.</p>
           <a class="guide-return" href="#topics">Back to topics ↑</a>
         </section>
@@ -102,7 +118,7 @@
           <h3 id="network-camera">Tether over the network · Beta</h3>
           <p>Join the camera’s Wi-Fi or connect both devices to the same network. Turn on <strong>Network cameras</strong> on desktop or <strong>Network camera</strong> on iPhone or iPad. Choose the brand. Hover over or tap the circled question mark for camera settings. For all modes except Canon (Utility), enter the <strong>camera’s</strong> IPv4 address and optional port. Start the shoot and check the connection in the menu.</p>
           <dl>
-            <dt>Canon (Utility)</dt><dd>Close Canon’s app. Choose Connect to EOS Utility on the camera and start pairing. Choose Search for Cameras. The camera with the lowest IP address is selected by default. Select a different camera from the list or use the refresh arrow to search again. Start the shoot and approve PhotoTether on the camera. Keep a writable card installed.</dd>
+            <dt>Canon (Utility)</dt><dd>Close Canon’s app. Choose Connect to EOS Utility on the camera and start pairing. Choose Search for Cameras. The camera with the lowest IP address is selected by default. Select a different camera from the list or use the refresh arrow to search again. Start the shoot and approve PhotoTether on the camera. Keep a writable card installed. For bursts, see <a href="#fast-transfers">Fast Transfers</a>.</dd>
             <dt>Canon (CCAPI)</dt><dd>Enable Camera Control API (CCAPI) without a login. Enter port 443 for HTTPS, for example <code>192.168.1.20:443</code>. Verify any self-signed certificate fingerprint before trusting it for the shoot. Other ports use HTTP, with 8080 as the default.</dd>
             <dt>Sony α</dt><dd>Try PC Remote or Remote Shooting on port 15740. Choose PC + Camera if available.</dd>
             <dt>Nikon</dt><dd>Use a Wi-Fi or LAN mode that accepts PTP/IP control on port 15740. Some modes require a paired vendor app.</dd>
@@ -111,12 +127,24 @@
           <p>FTP and gallery sharing are optional. Use a trusted network. Of these network camera modes, only Canon (CCAPI) on port 443 encrypts camera traffic. All four camera families await hardware testing.</p>
           <h3 id="formats">Choose RAW, JPEG or both on desktop</h3>
           <p>Open <strong>☰ → Preferences</strong> in setup or <strong>File → Preferences</strong> in the gallery. Set <strong>Preferred File Format</strong> to <strong>JPG</strong> (default), <strong>Raw</strong> or <strong>Raw + JPG</strong> and select <strong>Save</strong>. This applies immediately to USB and network cameras and carries over to future shoots on this computer. FTP and FTPS uploads are unaffected.</p>
-          <figure class="preferences-shot">
-            <a href="../assets/preferences.png"><img src="../assets/preferences.png" width="460" height="383" alt="Desktop Preferences with JPG selected and Camera Alert Sounds off." loading="lazy"></a>
-            <figcaption>For a fast preview, choose JPG. To keep both files on the host, choose Raw + JPG and check the <a href="#duplicates">paired frame</a>.</figcaption>
-          </figure>
           <p>PhotoTether may enable a missing format on supported cameras. This can use more card space and the setting can persist after disconnection. Check <strong>Manage Cameras</strong> and verify a test shot on the card and in the gallery. HEIF files do not count as JPG.</p>
           <p>For a Canon EOS connected over USB, PhotoTether tries to enable <strong>RAW + JPG</strong> if the camera records only the other format. With <strong>Raw</strong> selected, it keeps the camera’s JPG size and quality. If no matching RAW arrives within about two seconds of a JPG, PhotoTether warns you and imports the original JPG. With <strong>JPG</strong> selected, it waits for the JPG and imports the original RAW file (CR3 or CR2) if needed. Your saved preference stays the same.</p>
+          <h3 id="fast-transfers">Canon Fast Transfers · Beta</h3>
+          <p>Connect a compatible camera over the network using <a href="#network-camera">Canon (Utility)</a>. Turn on Fast Transfers to start a download as soon as the camera offers the file. The camera keeps the originals on its card. This option is off by default. Verify a test shot on the card and in the gallery.</p>
+          <ul>
+            <li><strong>Desktop</strong> · Open <strong>File → Preferences</strong>, choose the file format, turn on <strong>Fast Transfers</strong> and select <strong>Save</strong>. The setting applies to all compatible Canon (Utility) cameras on this computer. Pending transfers finish before the mode changes.</li>
+            <li><strong>iPhone or iPad</strong> · Turn on <strong>Fast transfers</strong> in host setup or <strong>Manage Cameras → Edit connection</strong>. Choose a format for each camera and keep the host in the foreground.</li>
+          </ul>
+          <figure class="preferences-shot">
+            <a href="../assets/preferences.png"><img src="../assets/preferences.png" width="460" height="479" alt="Desktop Preferences showing Raw + JPG with Fast Transfers enabled below the format picker." loading="lazy"></a>
+            <figcaption>Choose Raw + JPG to review the JPEG while the RAW waits. Both files share <a href="#duplicates">one gallery frame</a>.</figcaption>
+          </figure>
+          <dl>
+            <dt>JPG / JPEG only</dt><dd>Set the camera to RAW + JPEG. The host downloads just the JPEG as soon as it’s available.</dd>
+            <dt>Raw + JPG / RAW + JPEG</dt><dd>Set the camera to RAW + JPEG. The JPEG arrives first. Once the camera is idle and transfers have been quiet for two seconds, the host retrieves the RAW from the card. Another burst can pause that download.</dd>
+            <dt>Raw / RAW only</dt><dd>Set the camera to RAW or RAW + JPEG. The host requests the CR3 immediately and skips the JPEG.</dd>
+          </dl>
+          <p>Keep the camera connected until all RAW files finish. If you stop early, use <a href="#import">Import Images</a> for the remaining files. If Fast Transfers can’t start, check the warning in <strong>Manage Cameras</strong>. Standard transfers wait for the camera to write the files to its card.</p>
           <h3 id="import">Import existing images from a camera or card</h3>
           <p>Start or reopen a shoot. Manual import works even with the USB switch off. Only the host can browse the source. Shared viewers see photos as they enter the gallery.</p>
           <ul>
@@ -141,6 +169,18 @@
         <section id="manage" aria-labelledby="manage-title">
           <h2 id="manage-title">Manage multiple cameras</h2>
           <p>Mix FTP uploads, USB and network cameras in one shoot. Open <strong>Photoshoot → Manage Cameras</strong> to add each network camera or re-enable USB if you turned it off. For several wireless cameras, connect them to a shared router or hotspot the host can reach. Take a test shot with each body.</p>
+          <figure class="desktop-shot">
+            <a href="../assets/session-tools.png">
+              <picture>
+                <source type="image/webp" srcset="../assets/session-tools.webp">
+                <img src="../assets/session-tools.png" width="2880" height="1800" alt="Desktop photoshoot menu with Session Tools above two connected cameras named Studio and Detail." loading="lazy">
+              </picture>
+            </a>
+            <figcaption>Open <strong>☰</strong> and expand <strong>Cameras in this photoshoot</strong> to check which cameras are connected.</figcaption>
+          </figure>
+          <h3 id="storage">Check camera counts and storage</h3>
+          <p>Click the PhotoTether logo in the desktop host gallery for <strong>Session storage</strong> and <strong>Diagnostics</strong>. The bar shows other data in gray and shoot data in blue. Free space turns orange at 40 GB and red at 15 GB. Below 10 GB, transfers stop.</p>
+          <p>In Lite or Mirror on iPhone or iPad, tap the logo for <strong>Session overview</strong>. Check each camera’s status and photo count, and see how much space the shoot uses. The host also shows free space.</p>
           <h3 id="identify">Tell identical cameras apart</h3>
           <p>Each camera gets a number such as <strong>C1</strong>. Choose <strong>Rename</strong> to add a nickname viewers can see. If the host doesn’t recognize a returning camera, choose <strong>Identify as…</strong> before its first shot to reuse a disconnected camera’s number. Filtering the gallery by camera leaves the shutter target unchanged.</p>
           <p>When reopening a shoot, check <strong>Previous camera setup</strong> for the last USB setting and network addresses. This read-only list won’t start connections. The app keeps your USB setting until you quit. Add the network cameras you need for this shoot. Reassign lighting and photograph the labels again to resume QR grouping.</p>
@@ -181,7 +221,15 @@
 
         <section id="sharing" aria-labelledby="sharing-title">
           <h2 id="sharing-title">Share the gallery</h2>
-          <p>Turn on <strong>HTTP</strong> before starting the shoot. Connect the viewing device to the same local network. Guest Wi-Fi may block connections between devices. Use the host’s viewer QR code or complete address, including any access key.</p>
+          <h3 id="admin">Choose Read or Admin access</h3>
+          <p>Turn on <strong>HTTP</strong> before starting the shoot. Connect the viewing device to the same local network. Guest Wi-Fi may block connections between devices. Open the host’s photoshoot menu with <strong>☰</strong> on desktop or iPad, or the QR button on iPhone.</p>
+          <dl>
+            <dt>Read</dt><dd>Use this for clients. Each time you open the menu, the QR code starts on Read. Guests can browse, save JPEGs, follow the Shot Plan and start <a href="#live-view">Live View</a>. The viewer address and <strong>Open browser viewer</strong> always give Read access.</dd>
+            <dt>Admin</dt><dd>For a trusted teammate, switch to <strong>Admin</strong> below the QR code. Have them scan it in an updated Lite or Mirror app. They can adjust a compatible camera, tap to focus, take a picture, control connected lights and mark setups or poses complete.</dd>
+          </dl>
+          <p>To operate the camera or lights, choose <strong>Admin controls</strong> on desktop, <strong>Admin</strong> on iPhone or iPad, or <strong>View → Admin controls</strong> in Android Mirror. On iPhone or iPad, Lite also lets Admins update the <a href="#checklist">Shoot Checklist</a> and <a href="#organize">QR Manager</a> from <strong>Open</strong>. Lite on iPad adds <a href="#edit-on-ipad">full Shot Plan editing</a>.</p>
+          <p>The host pairs devices, assigns triggers, manages session settings and ends the shoot. Keep the Admin QR off public displays and out of screenshots. Use a trusted network and <a href="#encryption">HTTPS</a> where possible. Plain HTTP exposes credentials and commands to anyone monitoring the traffic.</p>
+          <p><strong>Switching back to Read hides the Admin code.</strong> Existing Admins keep their access. Choose <strong>Revoke Admin access</strong> under the Admin QR to stop all Admin controls and keep the gallery open. To restore controls, disconnect and scan the new Admin QR. The old code also expires when the shoot ends.</p>
           <h3 id="join-desktop">Join a session on desktop</h3>
           <ol>
             <li>On the second computer, open PhotoTether Lite and choose <strong>☰ → Join a session…</strong> on the setup screen.</li>
@@ -192,9 +240,12 @@
             <a href="../assets/join-session.png"><img src="../assets/join-session.png" width="740" height="300" alt="Join a session dialog with the viewer link field, Scan QR code, Open QR image and Join buttons." loading="lazy"></a>
             <figcaption>Use the gallery invitation. Printed QR labels identify photo groups and can’t open a session.</figcaption>
           </figure>
-          <p>Choose your own <a href="#live-view">Live View</a> layout, open <strong>Shot Plan</strong> or a linked <strong>Inspo Album</strong>, <a href="#save">save a JPEG</a> or <a href="#present">present on another screen</a>. The host keeps control of cameras, lighting, ratings and original files. Choose <strong>Disconnect</strong> to return to setup.</p>
+          <p>Choose your own <a href="#live-view">Live View</a> layout, open <strong>Shot Plan</strong> or a linked <strong>Inspo Album</strong>, <a href="#save">save a JPEG</a> or <a href="#present">present on another screen</a>. Ratings and original-file editing stay with the host. Choose <strong>Disconnect</strong> to return to setup.</p>
           <h3 id="other-viewers">Join on mobile or in a browser</h3>
-          <p>In PhotoTether Lite on iPhone or iPad, choose <strong>Join a session</strong>. In Mirror, go straight to scanning the viewer code or entering the address. For a browser, open the full link. On the desktop host, the QR code and <strong>Open browser viewer</strong> stay at the top of the photoshoot menu under <strong>Share photoshoot</strong>. Expand <strong>Connection details</strong> for the full link.</p>
+          <p>In PhotoTether Lite on iPhone or iPad, choose <strong>Join a session</strong>. In Mirror, go straight to scanning the QR code or entering the address. For a browser, open the full viewer link. On a desktop host, expand <strong>Connection details</strong> to find it.</p>
+          <h3 id="session-links">Open a session link or join offline</h3>
+          <p>On iPhone or iPad, scan with Camera and tap the prompt to open Lite or Mirror if your device recognizes PhotoTether links. Leave any current shoot before joining another. If a browser opens instead, it forwards you to the local gallery with Read access, even for an Admin code.</p>
+          <p><strong>Without internet</strong>, use the scanner inside Lite or Mirror, or open the host’s direct viewer address. The apps read both new session codes and older direct links locally. Camera handoff and browser forwarding work on private IPv4 networks. The browser needs internet access to load the forwarding page.</p>
           <h3>Choose who can join</h3>
           <p>When anonymous FTP is on and FTPS is off, a shared gallery is open to anyone who can reach it on the network. Disable FTP, require a camera login or enable FTPS to put a private access key in the viewer link and QR code. Anyone with the complete link can join. Restarting a shoot, even in the same folder, creates a fresh key. If you see <strong>403 Access Denied</strong>, scan the new code.</p>
           <p><strong>Anyone with gallery access can start Live View</strong> on a compatible camera, even while the host’s own preview is off. Leave HTTP off to keep the gallery and feed on the host.</p>
@@ -207,19 +258,51 @@
           <a class="guide-return" href="#topics">Back to topics ↑</a>
         </section>
 
+        <section id="apple-watch" aria-labelledby="watch-title">
+          <h2 id="watch-title">Apple Watch remote</h2>
+          <p>With PhotoTether Lite’s watch app (watchOS 9 or later), you can trigger a camera, adjust lights and check off poses. Connect over Wi-Fi to an updated Mac, Windows, Linux, iPad or iPhone host. The paired iPhone app can stay closed when another device hosts.</p>
+          <p>Already paired? Jump to <a href="#watch-controls">remote controls</a>, <a href="#watch-alerts">shoot-start alerts</a> or <a href="#trusted-watches">Trusted Watches</a>. You can also <a href="#watch-relay">connect through your iPhone</a>.</p>
+          <h3 id="watch-pairing">Pair over Wi-Fi</h3>
+          <ol>
+            <li>Start the shoot with gallery sharing on. Connect the camera and lights to the host. Keep a mobile host in the foreground. In the photoshoot menu, switch to <strong>Admin → Pair Apple Watch</strong> and leave the six-digit code visible.</li>
+            <li>Connect the watch to Wi-Fi that can reach the host. Enable Bluetooth on both devices for discovery. Open PhotoTether on the watch, tap <strong>Connect over Wi-Fi</strong> and check the host name. If the host doesn’t appear, choose <strong>Enter manually</strong> and match the IPv4 address, port and HTTPS setting shown on the host.</li>
+            <li>Enter the six-digit code. Leave <strong>Remember this host</strong> off for one shoot or turn it on to reconnect later. Tap <strong>Pair</strong> within two minutes.</li>
+            <li>If you chose to remember the host, match the watch label on both screens. Choose <strong>Trust for future shoots</strong> on the host and wait for the watch to confirm.</li>
+          </ol>
+          <p>Use trusted Wi-Fi. HTTP sends the pairing code and watch credentials unencrypted. For HTTPS, the watch must trust the host’s certificate for the displayed address.</p>
+          <h3 id="watch-controls">Take a picture and follow the shoot</h3>
+          <dl>
+            <dt>Shutter</dt><dd>Tap the camera name to choose a body. Set the timer to Off, 3s or 10s and tap the white shutter. Keep the watch active. Leaving the screen or losing the camera cancels the countdown. FTP-only cameras can send photos but offer no remote shutter.</dd>
+            <dt>Photo arrivals</dt><dd><strong>Shutter requested</strong> means the watch sent the command. A success tap means the photo count increased, including imports or shots from other cameras. A burst may give one tap. The watch also warns you if a camera disconnects. Check the gallery before repeating an uncertain shot.</dd>
+            <dt>Lighting</dt><dd>Choose a connected trigger, adjust the levels and tap <strong>Send groups</strong> or <strong>Send power</strong>. Relative Profoto changes take effect immediately. Confirm <strong>Test flash</strong> separately.</dd>
+            <dt>Shot Plan</dt><dd>Close any active plan editor. Open the first unfinished setup or pose and tap <strong>Mark complete</strong> to advance to the next one.</dd>
+          </dl>
+          <h3 id="watch-alerts">Reconnect and get shoot-start alerts</h3>
+          <p>The watch remembers one host. When that host starts sharing again, open PhotoTether to reconnect without a code. Turn on <strong>Shoot-start alerts</strong> below the shutter and allow Bluetooth and notifications. When you see <strong>Photoshoot started</strong>, tap <strong>Open Remote</strong> to reconnect. Opening the remote won’t fire the shutter.</p>
+          <p>Background discovery requires a supported watch (Series 6 or later). Open the app again after a restart or force quit. Keep the watch unlocked, nearby and on Wi-Fi. Focus and watchOS background limits can delay or block alerts. Alerts skip shoots you’ve already opened and shoots more than ten minutes old.</p>
+          <p>For quick access, add <strong>PhotoTether Remote</strong> to a watch face as a complication or pin it in the Smart Stack on watchOS 10 or later. The rectangular widget shows the host and the last reported camera and photo counts. On watchOS 11 or later, the Smart Stack can suggest recent shoots.</p>
+          <h3 id="trusted-watches">Manage trusted watches</h3>
+          <p>Open <strong>Admin → Trusted Watches</strong> on the host. You can trust several watches, but only one can control a shoot directly at a time. <strong>Pause for this shoot</strong> blocks automatic reconnection until you resume access or start a new shoot. <strong>Disconnect watch</strong> and <strong>Revoke Admin access</strong> also pause it for this shoot. Use <strong>Remove Watch</strong> for a lost watch or to end trust across shoots.</p>
+          <h3 id="watch-relay">Connect through the paired iPhone</h3>
+          <p>Choose <strong>Use iPhone</strong> on the watch’s Wi-Fi setup screen. Keep Lite open in the foreground on the paired iPhone. Host there or join another host with an Admin QR code. Read access and Guided Access on the iPhone disable this option. A USB camera attached to the iPhone can work with gallery sharing off.</p>
+          <p>When the paired iPhone hosts this way, turn on <strong>File → Preferences → Show free space on my watch</strong> and tap <strong>Save</strong> for a warning at 40 GB or less. This option starts off each shoot.</p>
+          <a class="guide-return" href="#topics">Back to topics ↑</a>
+        </section>
+
         <section id="kiosk" aria-labelledby="kiosk-title">
           <h2 id="kiosk-title">Hand over a gallery in Kiosk Mode</h2>
           <p>On a desktop host or joined computer, set up <a href="#present">presentation displays</a> first. Select the <strong>Kiosk Mode</strong> padlock and approve the system prompt. Wait for the gallery to fill the screen. Active presentations keep running and unused extended displays go black. A mirrored display duplicates the gallery, including dialogs.</p>
           <dl>
-            <dt>Mac</dt><dd>Use Touch ID, Apple Watch or the account password when offered. There’s no separate app PIN.</dd>
+            <dt>Mac</dt><dd>Use Touch ID, Apple Watch or the account password when offered. In System Settings → Lock Screen, set the Mac to require a password <strong>immediately</strong> after the display turns off. PhotoTether requests display sleep if it can’t send the Lock Screen shortcut.</dd>
             <dt>Windows 11</dt><dd>Use a sign-in method offered by Windows Security. Connect wireless displays before locking.</dd>
             <dt>Linux</dt><dd>On GNOME or KDE Plasma, choose <strong>Install and continue</strong> if prompted. An administrator approves the one-time setup. Then authenticate with your own account.</dd>
           </dl>
-          <p>Guests can browse, zoom, use built-in filters and watch Live View while the host receives photos. Camera controls, lighting changes and QR printing are blocked. The checklist, plan and QR labels are read-only. Actions such as revealing the invitation, saving a JPEG or changing a rating require fresh approval.</p>
-          <p>Select <strong>Exit Kiosk Mode</strong> and authenticate before switching apps. Switching away on Windows or Linux can lock the desktop. Signing back in leaves Kiosk Mode on. Approving <strong>Stop photoshoot</strong> or <strong>Disconnect</strong> also ends Kiosk Mode.</p>
+          <p>Guests can browse, zoom, use built-in filters and watch Live View while the host receives photos. Camera controls, lighting changes and QR printing are blocked on this screen. The checklist, plan and QR labels are read-only. Guests can scan the Read QR. Showing the viewer link or Admin QR, saving a JPEG and changing a rating require fresh approval.</p>
+          <p>Select <strong>Exit Kiosk Mode</strong> and authenticate before opening a browser, editor or other app. An unexpected app switch can lock the desktop. Signing back in leaves Kiosk Mode on. Approving <strong>Stop photoshoot</strong> or <strong>Disconnect</strong> also ends Kiosk Mode.</p>
           <p><strong>Check what guests can see.</strong> Kiosk Mode restricts this app on this computer. It leaves gallery content and other viewers’ access unchanged. Operating system shortcuts and display behavior vary. A crash or restart ends the restrictions.</p>
           <h3 id="guided-access">Use Guided Access on iPhone or iPad</h3>
-          <p>With Guided Access active, guests can browse shared references and review the plan. Exit Guided Access to edit it, print QR labels or operate a camera. The host asks for device authentication to reveal the invitation, change the linked album or open originals. Both host and joined viewers need approval each time they save to Photos or choose a custom LUT.</p>
+          <p>With Guided Access active, guests can scan the Read QR, browse shared references and review the plan. Exit Guided Access to edit it, print QR labels or operate a camera. The host asks for device authentication to show the viewer link or Admin QR, change the linked album or open originals. Both host and joined viewers need approval each time they save to Photos or choose a custom LUT.</p>
+          <p>Locking the host leaves authorized remote devices connected. To stop remote control, use <a href="#admin">Revoke Admin access</a> and review <a href="#trusted-watches">Trusted Watches</a>.</p>
           <a class="guide-return" href="#topics">Back to topics ↑</a>
         </section>
 
@@ -233,40 +316,41 @@
             <dt>Picture in picture</dt><dd>Drag the video over the photo and resize it with the slider. This layout hides camera controls.</dd>
           </dl>
           <h3 id="controls">Set exposure, focus and release the shutter</h3>
-          <p>If your camera supports <strong>Live View</strong>, its controls appear only over the live image on the host. With Live View off, <strong>Camera controls</strong> lists only cameras that offer remote shooting or exposure adjustments without Live View.</p>
+          <p>On the host, start <strong>Live View</strong> to see controls over the live image. With Live View off, <strong>Camera controls</strong> lists cameras that offer remote shooting or exposure adjustments without Live View. In a joined app, open the <a href="#admin">Admin controls</a> and select a camera. Read and browser viewers can watch the feed.</p>
           <p>Choose aperture, shutter speed and ISO from the values the camera offers. These settings change the camera itself. Keep a card inserted and choose <strong>Take picture</strong> to check the result.</p>
-          <p>With a compatible autofocus lens and movable AF area, tap a subject in the live image. Yellow means the request is pending, green confirms focus and red indicates failure. The marker clears if the camera sends no result. Available controls depend on the body, mode, firmware and lens. Joined viewers can watch only.</p>
+          <p>With a compatible autofocus lens and movable AF area, tap a subject in the live image. Yellow means the request is pending, green confirms focus and red indicates failure. The marker clears if the camera sends no result. Available controls depend on the body, mode, firmware and lens.</p>
           <h3 id="lighting">Adjust Godox and Profoto lights · Experimental</h3>
           <p>Open <strong>Photoshoot → Manage Lighting</strong> on the host. Enable Bluetooth on the flash or remote, disconnect competing apps, choose a brand and scan. Add more devices as needed. Open <strong>Lighting</strong> beside ISO or tap the lightning bolt on iPhone or iPad to select the camera’s assigned trigger.</p>
           <p>One camera and one trigger pair automatically. Additional cameras start unassigned. Use <strong>Camera assignments</strong> to share a trigger across bodies or choose <strong>None</strong>. Disconnecting cameras keeps the lighting devices connected. Switching brands disconnects only the selected device. Windows and Linux builds include the Bluetooth helper. Linux uses the system BlueZ service.</p>
           <ul>
-            <li><strong>Godox X3Pro-C</strong> lets you name groups, set manual power or TTL compensation in thirds of a stop and send selected groups. Check channel and beep settings before using the modeling light.</li>
+            <li><strong>Godox X3Pro-C</strong> lets you name groups, set manual power or TTL compensation in thirds of a stop and send selected groups. Check channel and beep settings before changing the modeling light. This command disables Multi mode.</li>
             <li><strong>Profoto Connect and AirX</strong> offer manual adjustments in tenths of a stop on compatible devices. Some remotes only accept relative changes, which send immediately. On Connect Pro, <strong>Send A–F</strong> writes all six levels.</li>
           </ul>
-          <p>Where available, load a saved preset, review the values and send them. Use <strong>Test flash</strong> separately. Both integrations still need physical testing. Verify settings on the equipment.</p>
+          <p>On the host or in a joined app with <a href="#admin">Admin access</a>, load a saved preset where available, review the values and send them. Godox group edits share the host’s draft until you choose <strong>Send groups</strong>. Use <strong>Test flash</strong> separately. Both integrations still need physical testing. Verify settings on the equipment.</p>
           <p>Enable <strong>Include sent levels in gallery details</strong> on each trigger to share the last sent settings for new shots from assigned cameras, including FTP cameras. They’re a reference. Delayed uploads, changes on the flash and actual TTL output can differ. Manual imports and missed photos recovered from the card skip these settings.</p>
           <a class="guide-return" href="#topics">Back to topics ↑</a>
         </section>
 
         <section id="organize" aria-labelledby="organize-title">
           <h2 id="organize-title">Group photos with QR labels</h2>
-          <p>For a portrait day or product shoot, create one label per subject. These labels organize photos. Use the separate viewer QR code to join a gallery.</p>
+          <p>For a portrait day or product shoot, create one label per subject. These labels organize photos. Use the separate <a href="#sharing">gallery invitation</a> to join a shoot.</p>
           <ol>
-            <li>Open <strong>QR Manager</strong> on the host. Enter an optional title, scan a barcode into the field, use <strong>Scan with camera…</strong> or <strong>Scan barcode image…</strong> on desktop or <strong>Scan barcode</strong> on iPhone or iPad. Choose <strong>Add code</strong>. Viewers can see each ID and title.</li>
+            <li>Choose <strong>☰ → QR Manager</strong> on a desktop or iPad host. On an iPhone host or after joining as an Admin in Lite on iPhone or iPad, use <strong>Open → QR Manager</strong>. Type an optional title or scan a barcode. On desktop, use <strong>Scan with camera…</strong> or <strong>Scan barcode image…</strong>, then <strong>Add code</strong>. On mobile, tap the barcode icon and choose <strong>Add QR Code</strong>.</li>
             <li>Choose <strong>Paper size</strong>. On iPhone or iPad, tap the printer icon first. <strong>Normal Paper</strong> includes US Letter, A4, US Legal and A5. Under <strong>Label Paper</strong>, match your Avery sheet number. Choose 22890 for 2 × 3 in labels, 22806 for 2 × 2 in squares or 5164 for 3⅓ × 4 in laser labels. <strong>Buy Now</strong> opens the matching product on Amazon US.</li>
-            <li>Choose the first available label on the numbered sheet. Selecting <strong>4</strong> leaves the first three positions blank. Printing continues left to right, then starts at the top left on the next sheet. Select <strong>1</strong> for a fresh sheet. Avery recommends feeding each sheet only once to avoid jams.</li>
+            <li>For label paper, choose the first available label on the numbered sheet. Selecting <strong>4</strong> leaves the first three positions blank. Printing continues left to right, then starts at the top left on the next sheet. Select <strong>1</strong> for a fresh sheet. Avery recommends feeding each sheet only once to avoid jams.</li>
             <li>Print the full list or the selected code on desktop. On iPhone or iPad, choose <strong>Print All Labels</strong> or check rows and tap <strong>Print Selected Labels</strong> to use AirPrint. For Avery sheets, use US Letter, portrait and single-sided printing. In a browser, use 100% scale, no margins and no headers or footers. Check alignment on plain paper first.</li>
             <li>Photograph one sharp, clearly lit label with its white border visible. Wait for the ID and title above the thumbnail before continuing. A divider marks the next group.</li>
             <li>Photograph a label with each camera that should use it. Each camera changes groups independently. Check <strong>Active QR</strong> in <strong>Manage Cameras</strong> to see the current assignment.</li>
           </ol>
-          <figure>
-            <a href="../assets/qr-manager.png"><img src="../assets/qr-manager.png" width="780" height="600" alt="QR Manager showing Avery 22890 with label 4 selected and the first three positions crossed out." loading="lazy"></a>
-            <figcaption>Generate labels in the shoot you’ll use. Codes from another shoot won’t switch groups.</figcaption>
+          <figure class="desktop-shot">
+            <a href="../assets/qr-manager.png"><img src="../assets/qr-manager.png" width="2880" height="1800" alt="QR Manager with Elena Cruz selected as QR 3, a preview of her code and options to print one or all eight codes on US Letter paper." loading="lazy"></a>
+            <figcaption>In this sample shoot, QR 3 identifies Elena Cruz. Generate your own labels for each shoot. Codes from another shoot won’t switch groups.</figcaption>
           </figure>
           <p>Photos from an unassigned camera stay in the main shoot folder. Cameras using the same label share a folder for the label photo, originals, previews and a text file with the ID and title. A recognized camera keeps its group when it reconnects. Reopening the shoot clears all active groups and preserves existing photo assignments.</p>
-          <h3>Follow the newest capture</h3>
-          <p>The gallery and each presentation follow the newest capture matching their filters. A ready photo can appear while another camera is still processing. Older imports and delayed transfers go into capture order without taking over the display. A new latest capture becomes current unless you locked or pinned the image.</p>
-          <p>Synchronize the cameras’ clocks before shooting. For captures in the same second, the later transfer appears first. If the camera did not record a readable time, the gallery uses the host’s local time when the transfer finished. Frame numbers stay the same as photos move into place.</p>
+          <p>To rename a group on iPhone or iPad, choose <strong>… → Edit</strong> and save. Existing photos show the new title and printed codes still work. To retire a label, choose <strong>Delete selected…</strong> on desktop or <strong>… → Delete</strong> on mobile. Confirm the ID. The old label stops working and affected cameras become unassigned. Existing photos keep their groups.</p>
+          <h3 id="capture-order">Follow the newest capture</h3>
+          <p>The gallery and latest-photo presentations follow the newest capture matching their filters. A ready photo can appear while another camera is still processing. Older imports and delayed transfers go into capture order without taking over the display. A new latest capture becomes current unless you locked or pinned the image.</p>
+          <p>Synchronize the cameras’ clocks before shooting. For shots within one second, PhotoTether uses fractions of a second when the camera records them. If capture times tie, the later transfer appears first. Without a readable capture time, the gallery uses the host’s local time when the transfer finished. Frame numbers stay the same as photos move into place.</p>
           <h3 id="duplicates">Find both files in a RAW + JPEG pair</h3>
           <p>The gallery matches the camera number, capture time to the second and filename without its extension. Different cameras can use the same filename at the same time. A stable tether identifier or an explicit camera match can establish identity without a serial number. Photos stay separate if the camera identity or capture time is uncertain.</p>
           <p>For a matching RAW and JPEG, the gallery and <strong>Open In…</strong> use the camera JPEG. If the RAW arrives first, the JPEG replaces its preview in place, even on a locked frame. The frame keeps its number, catalog rating, lighting details and QR group. Both originals stay in the shoot folder.</p>
@@ -274,23 +358,47 @@
         </section>
 
         <section id="review" aria-labelledby="review-title">
-          <h2 id="review-title">Review focus and exposure</h2>
+          <h2 id="review-title">Review photos and bursts</h2>
           <p>Use <strong>Recent image limit</strong> in desktop setup to show 10 to 1,000 images. Changing the limit leaves earlier files in the shoot folder.</p>
           <p>Each viewer can filter by camera, photographer, brand, model and serial number. Select several values in a field to include any of them. Combine fields to narrow the results. For example, choose two photographers and one camera model to see either person’s shots from that model. <strong>All</strong> clears a field.</p>
+          <figure class="desktop-shot">
+            <a href="../assets/host-gallery.png">
+              <picture>
+                <source type="image/webp" srcset="../assets/host-gallery.webp">
+                <img src="../assets/host-gallery.png" width="2880" height="1800" alt="Desktop gallery with Elena’s five-star headshot selected, camera settings on the right, an RGB histogram in the lower corner and nine portraits in the filmstrip." loading="lazy">
+              </picture>
+            </a>
+            <figcaption>The filmstrip groups portraits by <a href="#organize">QR label</a>. Choose <strong>View → Histogram</strong> to check exposure alongside the camera settings.</figcaption>
+          </figure>
+          <h3 id="previews">Zoom in while a photo loads</h3>
+          <p>On the host, you may see a new shot before the filmstrip updates. With progressive previews, the gallery and still presentations can show a smaller image first, then replace it with the full-resolution photo. When you follow a burst, the newest frame takes priority.</p>
+          <p>Zoom or pan on the preview. A spinning indicator while zoomed in means fine detail is still loading. The full image keeps your framing. Use <strong>Lock image</strong> to hold a shot through the next arrival. Wait for full resolution before judging sharpness or saving a JPEG. If a preview stays soft, select the frame again and check the connection.</p>
           <h3 id="expanded">Hold a frame or follow the latest</h3>
           <p>Use <strong>Lock image</strong> to stay on a photo as uploads arrive and <strong>Lock zoom</strong> to compare several at the same magnification. Drag the filmstrip divider to hide it, show compact thumbnails or resize labeled ones. Drag the photo to pan. Use <strong>100%</strong> in a joined desktop gallery, Mirror or a browser to check pixels, then <strong>Fit</strong> to see the frame.</p>
           <p>Expand the selected photo to fill the viewer. Older shots stay on screen as new photos arrive. If you expand the newest matching shot, the viewer follows incoming photos. Swipe left or press the right arrow for older photos. Swipe right or press the left arrow for newer ones. Tap the bottom edge for thumbnails and <strong>Follow latest</strong>, or the right edge for <strong>Image details</strong>. Tap inside the details pane to hold it for that photo.</p>
           <p>Use the contract button, Esc or Android Back to return. In a browser, <strong>Full screen</strong> also hides browser controls. On iPad you can use Safari’s <strong>Add to Home Screen</strong> and <strong>Open as Web App</strong> where available. The host must still be running.</p>
+          <h3 id="bursts">Choose a frame from a burst</h3>
+          <p>On a desktop, iPhone or iPad host, turn on <strong>View → Smart Burst Selection</strong> for this shoot. The filmstrip groups consecutive shots from the same camera and QR group taken up to one second apart. Each burst has one thumbnail with a photo count. The newest frame appears while the host checks the burst. The suggested frame takes its place when the count turns green.</p>
+          <p>Click or tap once to see the current pick. Double-click or double-tap to open the burst. Select a frame, use the arrow keys or swipe across the photo at <strong>Fit</strong> to review it. Double-click or double-tap any frame in the group to close it and return to the pick.</p>
+          <figure>
+            <a href="../assets/burst-pick.png"><img src="../assets/burst-pick.png" width="1218" height="280" alt="Sample filmstrip with frames 5, 4 and 3 inside green corners. Frame 3 has the Pick badge. A separate two-photo burst is collapsed." loading="lazy"></a>
+            <figcaption>The green corners mark the open burst. Frame 3 will be the cover when you close it.</figcaption>
+          </figure>
+          <p>You can also right-click or press and hold a thumbnail for <strong>Expand Group</strong> or <strong>Collapse Group</strong>. Selecting a photo outside the group closes it. While a group is open, new shots arrive in the filmstrip and the main image stays put. Following resumes when all groups are closed and the selected photo or group is first, unless <strong>Lock image</strong> is on.</p>
+          <h3 id="cherrypick">Cherrypick a different cover</h3>
+          <p>To change the pick, right-click or press and hold a burst frame in the main image or filmstrip and select <strong>Cherrypick</strong>. On iPhone and iPad, you can also turn on <strong>Cherrypick</strong> in <strong>Image details</strong>. The badge moves to your frame, the group closes and your choice appears on screen. The original suggestion keeps the <strong>Automatic pick</strong> label in <strong>Image details</strong>. Turn off <strong>Cherrypick</strong> on your choice to restore the automatic pick.</p>
+          <p>Open <strong>Image details</strong> to compare the top two frames or your choice and the automatic pick. Use <strong>Newer</strong> and <strong>Older</strong> to switch bursts. The host needs at least two readable frames. When it can’t assess eyes, it uses focus and exposure alone. A wink can look like a blink, so check the photo before assigning stars. Picks stay on the host and leave shared galleries, ratings and files unchanged.</p>
+          <p><strong>Shooting with <a href="#organize">QR labels</a>?</strong> A label beside a product or person assigns the group from the first shot. The host ignores the code when checking sharpness. Photos of just the label separate bursts. Repeated shots of the same label stack together without a Pick. Automatic display, latest-photo presentations, swipes and arrow keys skip label-only shots. Select a label thumbnail to view it directly.</p>
           <h3 id="focus">Read the camera’s focus point</h3>
           <p>Open <strong>Image details → Focus Point</strong> when the file contains usable coordinates. Tap a red box to magnify the target, even beyond 10× for small areas. The box shows where the camera aimed. Zoom in to judge sharpness yourself.</p>
           <h3 id="warnings">Check focus, eyes, clipping and brightness</h3>
           <p>Use <strong>View</strong> for focus peaking, warnings and the histogram. Find False Color under <strong>Adjust → Filters</strong>. These tools start off and apply to gallery and expanded photos. They stay out of Live View, presentations and saved files.</p>
           <dl>
             <dt>Focus Peaking</dt><dd>Bright green marks trace sharp, high-contrast edges. Zoom in to check fine details. Smooth surfaces may stay unmarked even when in focus.</dd>
-            <dt>False Color</dt><dd>Use the lower-left legend to read brightness after gallery corrections and filters. Violet marks the darkest shadows, green marks midtones, and yellow and red mark bright highlights. Red starts at 96% luma. Use Highlight Warning to check for pure white. Turn False Color off to return to your selected preset.</dd>
+            <dt>False Color</dt><dd>False Color replaces the current preset or custom LUT and keeps your gallery corrections. Choose another filter to switch looks or select <strong>None</strong> to clear the filter. Use the lower-left legend to read brightness. Violet marks the darkest shadows, green marks midtones, and yellow and red mark bright highlights. Red starts at 96% luma. Use Highlight Warning to check for pure white.</dd>
             <dt>Eye Warning</dt><dd>Green boxes indicate eyes that appear open and sharp. Orange marks possible softness or closed eyes. A crossed-out eye flags a possible issue. Squints can trigger a warning and obscured eyes may go unmarked.</dd>
-            <dt>Highlight Warning</dt><dd>Steady red outlines and flashing red Xs mark pure white areas of the displayed photo.</dd>
-            <dt>Shadow Warning</dt><dd>Steady blue outlines and flashing blue Xs mark pure black areas. Enable both warnings and zoom in to check small clipped regions.</dd>
+            <dt>Highlight Warning</dt><dd>A steady red outline and a flashing red basket weave pattern mark pure white areas of the displayed photo.</dd>
+            <dt>Shadow Warning</dt><dd>A steady blue outline and a flashing blue basket weave pattern mark pure black areas. Enable both warnings and zoom in to check small clipped regions.</dd>
             <dt>Histogram</dt><dd>Drag the panel anywhere in the photo pane, including the gutters around the image. RGB shows individual color channels. LUX shows relative image brightness. Shadows are on the left and highlights on the right. The plot covers the whole still even when zoomed in.</dd>
           </dl>
           <a class="guide-return" href="#topics">Back to topics ↑</a>
@@ -299,17 +407,23 @@
         <section id="select" aria-labelledby="select-title">
           <h2 id="select-title">Correct color, rate and save photos</h2>
           <h3 id="colorchecker">Match JPEG colors with ColorChecker</h3>
-          <p>On the desktop host, use a camera JPEG with a serial number or an identified tether. RAW previews and photos from an unverified camera are skipped. Use the 24-patch ColorChecker Classic panel (post-November 2014), including the Classic panel in the Passport Photo 2.</p>
+          <p>Use a JPEG from an identified camera. PhotoTether skips RAW previews and anonymous imports. Use the 24-patch ColorChecker Classic panel (post-November 2014), including the Classic panel in the Passport Photo 2.</p>
           <ol>
             <li>Photograph the whole grid in your subject’s light. Keep it sharp and evenly lit, without glare or clipped highlights. Keep the camera’s white balance and picture style consistent.</li>
-            <li>Choose <strong>Preview correction…</strong> when the chart is detected. For an existing image, choose <strong>Adjust → ColorChecker → Check selected JPEG…</strong>.</li>
-            <li>Compare the previews and check the camera number. Choose whether to correct still presentations, then select <strong>Apply</strong> for that camera. The correction starts with this JPEG in import order. Including earlier JPEGs replaces the camera’s previous corrections.</li>
+            <li>Choose <strong>Preview correction…</strong> on the desktop host or <strong>ColorChecker detected</strong> on mobile or in a browser. To check a photo again, use <strong>Adjust → ColorChecker → Check selected JPEG…</strong>.</li>
+            <li>Compare the previews and check the camera number. Choose whether to correct still presentations, then select <strong>Apply</strong>. The correction starts with this JPEG in import order. <strong>Include earlier JPEGs</strong> replaces that camera’s previous corrections.</li>
           </ol>
           <figure>
             <a href="../assets/color-checker.png"><img src="../assets/color-checker.png" width="840" height="546" alt="ColorChecker preview for camera C1 comparing a warm test chart with the corrected chart. Presentation correction is selected." loading="lazy"></a>
             <figcaption>Take another reference when the light changes. Switch saved corrections on or off for each camera under <strong>Adjust → ColorChecker</strong>.</figcaption>
           </figure>
-          <p>Calibration replaces Auto Color on matching JPEGs in the host gallery. Live View, joined viewers and originals stay unchanged. For a full-size copy with just the calibration, choose <strong>Image details → Save corrected JPEG…</strong>. Embedded metadata can include GPS coordinates and camera serial numbers. Check it before sharing.</p>
+          <p>Calibration replaces Auto Color on matching JPEGs before creative filters. Live View, other viewers and original files stay unchanged. Where the correction is saved depends on where you apply it.</p>
+          <dl>
+            <dt>Lite host</dt><dd>Desktop, iPhone and iPad hosts check incoming JPEGs and save corrections with the shoot.</dd>
+            <dt>Mobile viewer</dt><dd>Mirror on iPhone, iPad or Android and Lite in Join mode on iPhone or iPad check JPEGs as you open them. Your corrections last until you disconnect.</dd>
+            <dt>Browser</dt><dd>Each tab keeps its own corrections until you reload, disconnect or join another shoot. Use the browser for independent calibration on a second computer.</dd>
+          </dl>
+          <p>For a full-size copy with just the calibration, open <strong>Image details</strong> and choose <strong>Save corrected JPEG…</strong> on the desktop host, <strong>Save corrected JPEG to Photos</strong> on mobile or <strong>Save corrected JPEG</strong> in a browser. Check for GPS coordinates and camera serial numbers before sharing.</p>
           <h3 id="ratings">Write star ratings on the host</h3>
           <p>In <strong>Image details</strong>, choose one to five stars or <strong>Clear</strong> for zero. This also works in expanded view. The host reads existing XMP and EXIF ratings. If a file is locked or the format can’t be updated, check the message under the stars.</p>
           <p>Ratings update the catalog and full-resolution JPEG. All hosts preserve RAW originals. Desktop hosts also update other original formats in the shoot folder. The pixels and camera card stay unchanged.</p>
@@ -317,24 +431,27 @@
           <p>On a desktop host, choose <strong>Image details → Open In…</strong> and select a detected editor. The picker keeps the selected original even if another photo arrives. Supported editors include Photoshop, Affinity, Capture One, GIMP and darktable. DxO PhotoLab and RawTherapee appear only for RAW files. The editor must support your format.</p>
           <p>On an iPhone or iPad host, <strong>Open In…</strong> opens the system share sheet for the original. If the gallery shows only the JPEG from a pair, find the RAW in the <a href="#duplicates">shoot folder</a>.</p>
           <h3 id="save">Keep a JPEG copy</h3>
-          <p>On the host or in a joined app, open <strong>Image details</strong>. Each ordinary save copies the full-resolution gallery JPEG with its metadata, before display adjustments. Use <a href="#colorchecker">Save corrected JPEG…</a> on the desktop host to include a ColorChecker correction.</p>
+          <p>Open <strong>Image details</strong>. An ordinary save copies the full-resolution gallery JPEG with its metadata, before display adjustments. To include a ColorChecker correction, use the <a href="#colorchecker">corrected JPEG option</a> where available.</p>
           <ul>
             <li><strong>Mac, iPhone and iPad</strong> · Choose <strong>Save to Photos</strong> and allow add-only access. Guided Access requires device authentication for each save.</li>
             <li><strong>Windows and Linux</strong> · Choose <strong>Save to Folder…</strong> and a destination. A number is added if the filename already exists.</li>
             <li><strong>Android Mirror</strong> · <strong>Save to Photos</strong> adds a copy to <strong>Pictures/PhotoTether</strong>.</li>
+            <li><strong>Browser</strong> · Choose <strong>Save JPEG</strong> to download a copy.</li>
           </ul>
           <a class="guide-return" href="#topics">Back to topics ↑</a>
         </section>
 
         <section id="present" aria-labelledby="present-title">
           <h2 id="present-title">Present to a monitor or TV</h2>
-          <p>Set the second screen to extend your desktop. Open <strong>Present</strong>, choose a source, then a display. Repeat for another screen. For example, keep a client’s favorite on one monitor while a model sees the camera feed on another.</p>
+          <p>Set the second screen to extend your desktop. To keep a favorite on screen, right-click or press and hold the main photo, expanded photo or a carousel thumbnail. Choose <strong>Present Image</strong>, then a display. For a collapsed burst, the audience sees the cover photo. You can keep shooting and browsing. The photo stays on that display until you replace or stop it.</p>
+          <p>For a source that updates automatically, open <strong>Present</strong> in the gallery header and choose a mode and a display.</p>
           <dl>
             <dt>Present</dt><dd>Choose gallery filters, all cameras or a camera selection for each display. A still output holds its latest matching frame when a camera disconnects.</dd>
             <dt>Present Current</dt><dd>Show your selected frame at fit size. Use Lock image to hold it, then choose a different thumbnail to change it.</dd>
             <dt>Present Live</dt><dd>Show a compatible camera’s video feed. Select the camera first if several are available.</dd>
           </dl>
-          <p>Switch on <strong>Mirror Presentation</strong> to flip all your outputs left to right for a model facing the screen. The gallery and other viewers keep their own orientation. Use <strong>Present → Stop</strong> for a particular display.</p>
+          <p>Use <strong>Present → Stop</strong> for one display or <strong>Present → None</strong> to stop all presentations from this viewer, including casting and AirPlay. Your gallery selection and presentation settings stay in place.</p>
+          <p>Switch on <strong>Mirror Presentation</strong> to flip all your outputs left to right for a model facing the screen. The gallery and other viewers keep their own orientation.</p>
           <h3 id="looks">Give the audience a different look</h3>
           <p>Use <strong>Adjust → Corrections</strong> and the presets in <strong>Adjust → Filters</strong> for your photo, expanded view and filmstrip. Use the same corrections and presets under <strong>Present</strong> for all your audience displays, including live presentations, casting and AirPlay. For example, review in color while showing black and white to the client.</p>
           <ul>

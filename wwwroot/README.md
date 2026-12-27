@@ -24,6 +24,8 @@ The [browser fallback](session/index.html) reads the fragment locally. It accept
 
 The homepage links to [the feature guide](features/index.html) by task. Keep the section IDs stable for links from the homepage and support page. Check the root README, the iOS host, both Mirror projects, and the Apple USB and lighting guides when updating feature availability. Distinguish development features and unverified hardware from store releases.
 
+Use the [invitation guide](../README.md#read-and-admin-invitations) and [Apple Watch guide](../ios/README.md#apple-watch-remote) to check remote access. Keep the browser handoff read-only. The Admin QR grants remote controls in native apps. Apple Watch pairing uses its own code. Check both [desktop](../README.md#network-tethering-beta) and [mobile](../ios/README.md#fast-transfers) settings when updating Canon Fast Transfers.
+
 ## Support and privacy pages
 
 `support/index.html` and `privacy/index.html` provide the `/support/` and
@@ -43,10 +45,11 @@ The app sections and the download area under `id="availability"` in `index.html`
 
 ## Assets and product details
 
-- `assets/host-gallery.png` shows the desktop host with five simulated chart photographs from the ColorChecker test fixture, the RGB histogram and a five-star rating. `assets/join-session.png` shows the empty desktop Join dialog.
-- `assets/host-setup.png` uses the desktop Canon (Utility) setup capture from `.tools/utility-picker-preview/utility-setup.png`.
-- `assets/preferences.png` and `assets/color-checker.png` show the desktop preferences and correction preview from `.tools/preferences-preview/` and `.tools/colorchecker-test/`.
-- `assets/shoot-checklist.png` and `assets/qr-manager.png` use `checklist.png` and `qr-manager-avery.png` from the desktop UI tests. Set `PHOTOTETHER_UI_PREVIEW_DIR` when running `ChecklistMenuOpensTwoLinkedSectionsWithoutNetworking` and `QrPaperPickerGroupsSizesAndOffersOnlyTheSelectedLabelStock` to refresh the captures. The sample label belongs to a test shoot.
+- The homepage and feature guide use the five 2880 × 1800 PNGs from `artifacts/PhotoTether-Lite-Mac-App-Store/`. In order, the copies in `assets/` are `host-gallery.png`, `session-tools.png`, `qr-manager.png`, `shoot-checklist.png` and `shot-plan.png`. The portrait session uses generated headshots, fictional camera details and a sample subject code.
+- When replacing the gallery, Session Tools or Shot Plan PNG, refresh its matching 1440 × 900 WebP preview too. The screenshot links open the full PNGs. The two smaller manager files use the PNGs directly.
+- `assets/join-session.png` shows the empty desktop Join dialog.
+- `assets/preferences.png` shows Fast Transfers with Raw + JPG from `artifacts/fast-preference-preview/preferences-paired.png`. To refresh, set `PHOTOTETHER_UI_PREVIEW_DIR` and run `LocalGalleryStartsWithoutNetworkOrHiddenCredentials`. The correction preview in `assets/color-checker.png` comes from `.tools/colorchecker-test/`.
+- `assets/burst-pick.png` uses the sample filmstrip in `.tools/cherrypick-preview/single-pick.png`. The test portrait is from the public-domain NASA astronaut image used by the eye analysis tests.
 - `assets/phototether-icon.png` uses the icon from `src/PhotoTether/Assets/phototether-icon.png`. The Mirror section and download listing use a copy of the project’s `assets/mirror-icon.png`.
 
 Use development sessions with sample data for screenshots. Check names, serial numbers, access keys, QR codes and file paths before including a capture. Use the address and ports displayed by your own host for camera setup.
